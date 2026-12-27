@@ -1,0 +1,19 @@
+{
+  "id": "gog",
+  "name": "GOG",
+  "version": "1.0.0",
+  "author": "ruruthegeek",
+  "homepage": "https://www.gog.com",
+  "api": 1,
+  "hosts": ["auth.gog.com", "embed.gog.com"],
+  "integrations": [{
+    "id": "gog_library",
+    "name": {"en": "GOG: owned games", "ja": "GOG の所有ゲーム"},
+    "kind": "yank",
+    "every": 1440,
+    "login": "https://auth.gog.com/auth?client_id=46899977096215655&redirect_uri=https%3A%2F%2Fembed.gog.com%2Fon_login_success%3Forigin%3Dclient&response_type=code&layout=client2",
+    "fields": [
+      {"name": "code", "label": {"en": "Address of the page after the login", "ja": "ログイン後に開くページの URL"}, "type": "code", "required": true}
+    ]
+  }]
+}
